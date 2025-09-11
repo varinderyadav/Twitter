@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+{% block title %}
+Registration-form
+{% endblock title %}
+
+{% block content %}
+<h1>Registration-Form:</h1>
+<br>
+<form method = "POST">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button class = "btn btn-primary">Register</button>
+    </form>
+<p> Hava An Account? <a href="{% url 'login'%}">Login Here</a>  </p>
+
+{% if form.errors %}
+    <div style="color: red;">
+        {{ form.errors }}
+    </div>
+    {% endif %}
+
+{% endblock content %}
