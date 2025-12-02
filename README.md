@@ -1,6 +1,6 @@
-# Twitter (Django Mini)
+# Twitter Lite(Python , Django)
 
-Small Django project implementing a minimal Twitter-like app where users can register, log in, create tweets (text + optional photo), edit and delete their own tweets, and browse/search tweets.
+Django project implementing a  Twitter-like app where users can register, log in, create tweets (text + optional photo), edit and delete their own tweets, and browse/search tweets.
 
 **Project layout (important files)**
 - `manage.py`: Django management script.
